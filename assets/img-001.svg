@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">Edicarlos Cruz</title>
+  <desc id="desc">Monograma EC geométrico: letra E champanhe aninhada em C dourado antigo sobre campo preto.</desc>
+  <!-- Campo preto -->
+  <rect x="104" y="104" width="816" height="816" rx="150" fill="#101012"/>
+  <!-- Filete interno discreto -->
+  <rect x="132" y="132" width="760" height="760" rx="124" fill="none" stroke="#4A3D28" stroke-width="3"/>
+  <!-- C: arco dourado antigo, abertura à direita -->
+  <path d="M 719.6 715.3 A 278 278 0 1 1 719.6 308.7" fill="none" stroke="#AE8A54" stroke-width="62"/>
+  <!-- E: forma geométrica champanhe, terminais chanfrados -->
+  <path d="M 355 318 H 655 L 625 380 H 417 V 481 H 555 V 543 H 417 V 644 H 625 L 655 706 H 355 Z" fill="#D9C69A"/>
+  <!-- Ponta da barra central: avanço / alto nível -->
+  <polygon points="555,481 623,512 555,543" fill="#AE8A54"/>
+</svg>

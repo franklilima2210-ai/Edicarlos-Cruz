@@ -7,7 +7,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/img-001.svg">
 <link rel="icon" type="image/png" sizes="1024x1024" href="assets/img-002.png">
 <link rel="apple-touch-icon" href="assets/img-002.png">
-<title>Edicarlos Cruz — Seu alto nível começa aqui</title>
+<title>Edicarlos Cruz — Seu próximo nível começa aqui</title>
 <meta name="description" content="Edicarlos Cruz, consultor de Desenvolvimento Humano e Organizacional. Consultorias personalizadas para alavancar a sua carreira. Psicólogo, CRP 11-17396.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +28,7 @@ img{display:block;max-width:100%}
 a{text-decoration:none;color:inherit}
 a:focus-visible,button:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
 .wrap{max-width:1140px;margin:0 auto;padding-left:40px;padding-right:40px}
-section{padding:88px 0;scroll-margin-top:84px;position:relative}
+section{padding:88px 0;scroll-margin-top:100px;position:relative}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:"Poppins",sans-serif;font-weight:500;font-size:12.5px;letter-spacing:2.2px;text-transform:uppercase;color:var(--ouro2);margin-bottom:16px}
 .eyebrow::before{content:"";width:28px;height:2px;background:linear-gradient(90deg,var(--ouro-d),var(--ouro2));flex:none}
 .branco .eyebrow,.claro .eyebrow{color:var(--ouro-d)}
@@ -47,7 +47,7 @@ section{padding:88px 0;scroll-margin-top:84px;position:relative}
 .branco h2,.claro h2{color:var(--bordo)}
 /* Cabeçalho */
 header{position:sticky;top:0;z-index:60;background:linear-gradient(180deg,rgba(30,32,38,.98),rgba(10,11,13,.98));border-bottom:1px solid rgba(230,200,126,.22)}
-.nav{display:flex;align-items:center;gap:24px;padding:13px 40px;max-width:1140px;margin:0 auto}
+.nav{display:flex;align-items:center;gap:24px;padding:10px 40px;max-width:1140px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:12px;margin-right:auto;min-width:0}
 .monograma{width:44px;height:44px;flex:none;border:1px solid rgba(230,200,126,.75);border-radius:6px;color:var(--ouro2);background:linear-gradient(150deg,rgba(230,200,126,.20),rgba(230,200,126,.04));display:grid;place-items:center;font-family:"Poppins",sans-serif;font-weight:600;font-size:19px}
 .logo b{display:block;font-family:"Poppins",sans-serif;font-weight:500;font-size:16.5px;color:#fff;line-height:1.2;white-space:nowrap}
@@ -71,7 +71,8 @@ header{position:sticky;top:0;z-index:60;background:linear-gradient(180deg,rgba(3
 .hero .wrap{position:relative;z-index:2;display:flex;align-items:center;min-height:680px;padding-top:72px;padding-bottom:84px}
 .hero-copy{max-width:640px}
 .selo{display:inline-block;font-size:12px;font-weight:500;letter-spacing:1.6px;text-transform:uppercase;color:var(--champ);border:1px solid rgba(233,226,210,.5);border-radius:4px;padding:7px 13px;margin-bottom:24px;background:rgba(10,11,13,.35)}
-.hero h1{font-size:clamp(44px,5.6vw,72px);line-height:1.08;max-width:640px;overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
+.hero h1{font-size:clamp(46px,5.6vw,76px);line-height:1.08;max-width:640px;overflow-wrap:normal;word-break:normal;hyphens:none}
+.hero h1 .h1-linha{display:block;white-space:nowrap}
 .hero .sub{font-size:17.5px;line-height:1.65;color:#f0ebdf;max-width:500px;margin:22px 0 34px}
 .hero-note{margin-top:18px;font-size:14px;color:var(--champ);display:flex;align-items:center;gap:9px}
 .hero-note svg{width:17px;height:17px;stroke:var(--ouro2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -248,8 +249,8 @@ section{padding:72px 0}
 }
 @media (max-width:680px){
 .wrap{padding-left:clamp(18px,6.2vw,24px);padding-right:clamp(18px,6.2vw,24px)}
-section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
-.nav{padding:12px clamp(16px,5.1vw,20px);gap:10px}
+section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:88px}
+.nav{padding:10px clamp(16px,5.1vw,20px);gap:10px}
 .logo{gap:10px;overflow:hidden}
 .logo b{font-size:clamp(13px,3.7vw,14.5px)}
 .logo small{font-size:clamp(7.5px,2.2vw,8.5px);letter-spacing:.08em}
@@ -273,7 +274,7 @@ section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
 .hero .wrap{align-items:flex-start;min-height:0;padding-top:clamp(22px,7.2vw,28px);padding-bottom:calc(124vw + clamp(16px,5.5vw,26px));text-align:center}
 .hero-copy{max-width:100%;margin:0 auto}
 .selo{margin-bottom:clamp(10px,3.6vw,14px);max-width:100%;font-size:clamp(9.5px,2.85vw,11px);letter-spacing:.11em;padding:.64em 1em}
-.hero h1{font-size:clamp(37px,11.4vw,48px);line-height:1.1;letter-spacing:-.5px;margin:0 auto;max-width:100%;overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
+.hero h1{font-size:clamp(30px,10.2vw,44px);line-height:1.12;letter-spacing:-.5px;margin:0 auto;max-width:100%;overflow-wrap:normal;word-break:normal;hyphens:none}
 .hero .sub{font-size:clamp(14px,4vw,15.5px);line-height:1.6;margin:clamp(11px,3.6vw,14px) auto clamp(18px,5.6vw,22px)}
 .hero .btn{max-width:100%;font-size:clamp(14px,3.9vw,15px);padding:clamp(12px,3.6vw,14px) clamp(20px,6.7vw,26px)}
 .hero-note{font-size:clamp(13px,3.6vw,14px)}
@@ -320,7 +321,7 @@ section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
 .selo{letter-spacing:.09em}
 }
 /* Fotos diferentes por bloco, ambientes elegantes, sem gravata dourada */
-.logo-completa{height:52px;width:auto;flex:none}
+.logo-completa{height:72px;width:auto;flex:none}
 .rodape .logo{margin-right:0}
 .rodape .logo-completa{height:72px}
 .foto-bloco img.foto-reuniao{object-position:50% 18%}
@@ -328,7 +329,7 @@ section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
 .quem-foto img{object-position:50% 22%}
 .contato-foto{width:118px;height:118px;margin:0 auto 22px;border-radius:50%;object-fit:cover;object-position:50% 16%;border:1px solid rgba(230,200,126,.55);box-shadow:0 8px 24px rgba(0,0,0,.35)}
 @media (max-width:680px){
-.logo-completa{height:44px}
+.logo-completa{height:60px}
 .rodape .logo-completa{height:62px}
 .contato-foto{width:104px;height:104px}
 }
@@ -449,7 +450,7 @@ section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
   <div class="wrap">
     <div class="hero-copy">
       <span class="selo">Consultor de Desenvolvimento Humano e Organizacional</span>
-      <h1>Seu <em>alto nível</em> começa aqui.</h1>
+      <h1><span class="h1-linha">Seu <em>próximo</em></span><span class="h1-linha"><em>nível</em> começa</span><span class="h1-linha">aqui.</span></h1>
       <p class="sub">Consultorias personalizadas para quem quer alavancar a carreira de maneira mais rápida, com direção e autoconhecimento.</p>
       <div class="cta-row">
         <a class="btn" href="https://wa.me/5585988966304?text=Ol%C3%A1%2C%20Edicarlos%21%20Quero%20alavancar%20minha%20carreira.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20consultoria%3F" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
@@ -761,12 +762,12 @@ section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
       </div>
     </div>
     <div class="midia-videos">
-      <figure class="video-slot"><video src="assets/video-001.mp4" poster="assets/img-071.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de entrevista de Edicarlos Cruz com microfone da TVC"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de entrevista de Edicarlos Cruz com microfone da TVC"><img src="assets/img-071.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
-      <figure class="video-slot"><video src="assets/video-002.mp4" poster="assets/img-072.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de evento com participantes em auditório"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de evento com participantes em auditório"><img src="assets/img-072.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
-      <figure class="video-slot"><video src="assets/video-003.mp4" poster="assets/img-073.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de apresentação em evento, com fala ao microfone"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de apresentação em evento, com fala ao microfone"><img src="assets/img-073.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
-      <figure class="video-slot"><video src="assets/video-004.mp4" poster="assets/img-074.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo 4 de Edicarlos Cruz"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo 4 de Edicarlos Cruz"><img src="assets/img-074.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
-      <figure class="video-slot"><video src="assets/video-005.mp4" poster="assets/img-075.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de entrevista com repórter segurando microfone da TVC"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de entrevista com repórter segurando microfone da TVC"><img src="assets/img-075.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
-      <figure class="video-slot"><video src="assets/video-006.mp4" poster="assets/img-076.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de salão de evento preparado para um jantar"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de salão de evento preparado para um jantar"><img src="assets/img-076.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
+      <figure class="video-slot"><video src="assets/video-001.mp4" poster="assets/img-072.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de entrevista de Edicarlos Cruz com microfone da TVC"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de entrevista de Edicarlos Cruz com microfone da TVC"><img src="assets/img-072.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
+      <figure class="video-slot"><video src="assets/video-002.mp4" poster="assets/img-074.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de evento com participantes em auditório"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de evento com participantes em auditório"><img src="assets/img-074.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
+      <figure class="video-slot"><video src="assets/video-003.mp4" poster="assets/img-076.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de apresentação em evento, com fala ao microfone"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de apresentação em evento, com fala ao microfone"><img src="assets/img-076.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
+      <figure class="video-slot"><video src="assets/video-004.mp4" poster="assets/img-078.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo 4 de Edicarlos Cruz"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo 4 de Edicarlos Cruz"><img src="assets/img-078.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
+      <figure class="video-slot"><video src="assets/video-005.mp4" poster="assets/img-080.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de entrevista com repórter segurando microfone da TVC"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de entrevista com repórter segurando microfone da TVC"><img src="assets/img-080.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
+      <figure class="video-slot"><video src="assets/video-006.mp4" poster="assets/img-082.webp" controls preload="none" playsinline width="720" height="1280" aria-label="Vídeo de salão de evento preparado para um jantar"></video><button type="button" class="video-capa" aria-label="Reproduzir: Vídeo de salão de evento preparado para um jantar"><img src="assets/img-082.webp" alt="" width="720" height="1280" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="video-capa-texto">Clique para ver</span></button></figure>
     </div>
   </div>
 </section>
@@ -775,7 +776,7 @@ section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
   <svg class="curvas" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M-60 780 C 380 600, 920 880, 1500 560" fill="none" stroke="rgba(230,200,126,.24)" stroke-width="1.4"/><path d="M-60 840 C 460 670, 980 930, 1500 640" fill="none" stroke="rgba(230,200,126,.13)" stroke-width="1.2"/><path d="M1020 -80 C 1210 140, 1350 220, 1520 200" fill="none" stroke="rgba(230,200,126,.16)" stroke-width="1.2"/></svg>
   <div class="wrap">
     <div class="contato-card">
-      <img class="contato-foto" src="assets/img-077.webp" alt="Edicarlos Cruz de camisa azul-marinho, em estúdio cinza claro elegante" loading="lazy">
+      <img class="contato-foto" src="assets/img-083.webp" alt="Edicarlos Cruz de camisa azul-marinho, em estúdio cinza claro elegante" loading="lazy">
       <h2>Vamos conversar sobre o <em>seu próximo nível?</em></h2>
       <p class="lead">Chame no WhatsApp e conte o seu momento. Você recebe a orientação do melhor caminho para o seu objetivo.</p>
       <div class="contato-itens">
@@ -830,7 +831,7 @@ section{padding:clamp(48px,15vw,62px) 0;scroll-margin-top:76px}
       <a href="https://instagram.com/edicarloscruz_oficial" target="_blank" rel="noopener">Instagram</a>
       <a href="https://wa.me/5585988966304" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
-    <p class="direitos">© 2026 Edicarlos Cruz — Consultor de Desenvolvimento Humano e Organizacional · CRP 11-17396. Seu alto nível começa aqui.</p>
+    <p class="direitos">© 2026 Edicarlos Cruz — Consultor de Desenvolvimento Humano e Organizacional · CRP 11-17396. Seu próximo nível começa aqui.</p>
   </div>
 </footer>
 
